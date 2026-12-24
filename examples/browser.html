@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Urdu Nastaliq OCR: example</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 60rem; margin: 2rem auto; padding: 0 1rem; color: #1b1b1f }
+  canvas { max-width: 100%; border: 1px solid #ccd }
+  #text { font: 20px/2.2 "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", serif; white-space: pre-wrap; border: 1px solid #ccd; padding: 1rem; min-height: 6rem }
+</style>
+<h1>Urdu Nastaliq OCR</h1>
+<p>Choose a scan or a photo of a printed Urdu page. It is read on this device; nothing is uploaded.</p>
+<p><label>Picture: <input type="file" id="file" accept="image/*"></label> <button type="button" id="try">Use the example page</button></p>
+<p id="state" role="status">Loading the reader…</p>
+<h2>Text</h2>
+<div id="text" dir="rtl" lang="ur"></div>
+<h2>Words found</h2>
+<canvas id="page" width="10" height="10"></canvas>
+<!-- Serve the repository with any web server, for example `npx serve`, and open /examples/browser.html -->
+<script type="module">
+  import { createReader, pixelsOf } from '../dist/urdu-nastaliq-ocr.js';
+
+  const $ = (id) => document.getElementById(id);
+  const reader = await createReader();
+  $('state').textContent = 'Ready.';
+
+  async function show(file) {
+    const pixels = await pixelsOf(file);
+    const start = performance.now();
+    const page = await reader.read(pixels, (done) => ($('state').textContent = `Reading: ${Math.round(done * 100)}%`));
+    $('state').textContent = `${page.lines.length} lines in ${((performance.now() - start) / 1000).toFixed(1)} seconds.`;
+    $('text').textContent = page.text;
+    const canvas = $('page');
+    canvas.width = pixels.width;
+    canvas.height = pixels.height;
+    const g = canvas.getContext('2d');
+    g.putImageData(pixels, 0, 0);
+    g.lineWidth = Math.max(1, pixels.width / 800);
+    g.strokeStyle = '#2563eb';
+    for (const line of page.lines) for (const { box } of line.words) g.strokeRect(box.x0, box.y0, box.x1 - box.x0, box.y1 - box.y0);
+  }
+
+  $('file').onchange = () => $('file').files[0] && show($('file').files[0]);
+  $('try').onclick = async () => show(await (await fetch('../test/pages/photo.png')).blob());
+</script>
+</html>

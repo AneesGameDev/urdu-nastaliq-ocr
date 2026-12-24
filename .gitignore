@@ -1,0 +1,4 @@
+node_modules/
+bench/fonts/
+bench/pages/
+*.traineddata

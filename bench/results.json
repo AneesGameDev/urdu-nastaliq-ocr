@@ -1,0 +1,257 @@
+[
+ {
+  "font": "Noto Nastaliq Urdu",
+  "seen": true,
+  "kind": "clean print, 300 DPI",
+  "pages": 11,
+  "words": 2229,
+  "letters": 10020,
+  "ms": 7213.099999999162,
+  "ours": [
+   24,
+   21
+  ],
+  "tesseract": [
+   1321,
+   2024
+  ]
+ },
+ {
+  "font": "Noto Nastaliq Urdu",
+  "seen": true,
+  "kind": "phone photo, 200 DPI",
+  "pages": 11,
+  "words": 2229,
+  "letters": 10020,
+  "ms": 7317.9000000003725,
+  "ours": [
+   24,
+   21
+  ],
+  "tesseract": [
+   1674,
+   3922
+  ]
+ },
+ {
+  "font": "Noto Nastaliq Urdu",
+  "seen": true,
+  "kind": "poor photo, 150 DPI",
+  "pages": 11,
+  "words": 2229,
+  "letters": 10020,
+  "ms": 6371.699999999721,
+  "ours": [
+   24,
+   19
+  ],
+  "tesseract": [
+   3137,
+   8134
+  ]
+ },
+ {
+  "font": "Jameel Noori Nastaleeq",
+  "seen": true,
+  "kind": "clean print, 300 DPI",
+  "pages": 7,
+  "words": 2229,
+  "letters": 10024,
+  "ms": 5461.9000000003725,
+  "ours": [
+   60,
+   45
+  ],
+  "tesseract": [
+   1834,
+   3141
+  ]
+ },
+ {
+  "font": "Jameel Noori Nastaleeq",
+  "seen": true,
+  "kind": "phone photo, 200 DPI",
+  "pages": 7,
+  "words": 2229,
+  "letters": 10024,
+  "ms": 6142.899999999907,
+  "ours": [
+   55,
+   41
+  ],
+  "tesseract": [
+   1828,
+   3377
+  ]
+ },
+ {
+  "font": "Jameel Noori Nastaleeq",
+  "seen": true,
+  "kind": "poor photo, 150 DPI",
+  "pages": 7,
+  "words": 2229,
+  "letters": 10024,
+  "ms": 5539.899999999441,
+  "ours": [
+   91,
+   141
+  ],
+  "tesseract": [
+   2852,
+   7308
+  ]
+ },
+ {
+  "font": "Gulzar",
+  "seen": true,
+  "kind": "clean print, 300 DPI",
+  "pages": 10,
+  "words": 2229,
+  "letters": 10021,
+  "ms": 6337.0999999996275,
+  "ours": [
+   19,
+   24
+  ],
+  "tesseract": [
+   1509,
+   2728
+  ]
+ },
+ {
+  "font": "Gulzar",
+  "seen": true,
+  "kind": "phone photo, 200 DPI",
+  "pages": 10,
+  "words": 2229,
+  "letters": 10021,
+  "ms": 6698.499999999069,
+  "ours": [
+   22,
+   28
+  ],
+  "tesseract": [
+   1630,
+   3387
+  ]
+ },
+ {
+  "font": "Gulzar",
+  "seen": true,
+  "kind": "poor photo, 150 DPI",
+  "pages": 10,
+  "words": 2229,
+  "letters": 10021,
+  "ms": 5972.299999999814,
+  "ours": [
+   19,
+   21
+  ],
+  "tesseract": [
+   3904,
+   10055
+  ]
+ },
+ {
+  "font": "IranNastaliq",
+  "seen": false,
+  "kind": "clean print, 300 DPI",
+  "pages": 12,
+  "words": 2229,
+  "letters": 10019,
+  "ms": 7348.599999999162,
+  "ours": [
+   830,
+   1319
+  ],
+  "tesseract": [
+   2259,
+   5545
+  ]
+ },
+ {
+  "font": "IranNastaliq",
+  "seen": false,
+  "kind": "phone photo, 200 DPI",
+  "pages": 12,
+  "words": 2229,
+  "letters": 10019,
+  "ms": 7344.600000000093,
+  "ours": [
+   852,
+   1350
+  ],
+  "tesseract": [
+   2193,
+   5904
+  ]
+ },
+ {
+  "font": "IranNastaliq",
+  "seen": false,
+  "kind": "poor photo, 150 DPI",
+  "pages": 12,
+  "words": 2229,
+  "letters": 10019,
+  "ms": 6932.799999999814,
+  "ours": [
+   843,
+   1395
+  ],
+  "tesseract": [
+   3887,
+   9909
+  ]
+ },
+ {
+  "font": "Microsoft Sans Serif (Naskh)",
+  "seen": false,
+  "kind": "clean print, 300 DPI",
+  "pages": 8,
+  "words": 2229,
+  "letters": 10023,
+  "ms": 9458.69999999972,
+  "ours": [
+   19,
+   22
+  ],
+  "tesseract": [
+   127,
+   297
+  ]
+ },
+ {
+  "font": "Microsoft Sans Serif (Naskh)",
+  "seen": false,
+  "kind": "phone photo, 200 DPI",
+  "pages": 8,
+  "words": 2229,
+  "letters": 10023,
+  "ms": 9153.299999999348,
+  "ours": [
+   32,
+   33
+  ],
+  "tesseract": [
+   249,
+   717
+  ]
+ },
+ {
+  "font": "Microsoft Sans Serif (Naskh)",
+  "seen": false,
+  "kind": "poor photo, 150 DPI",
+  "pages": 8,
+  "words": 2229,
+  "letters": 10023,
+  "ms": 10873.100000000093,
+  "ours": [
+   313,
+   504
+  ],
+  "tesseract": [
+   1491,
+   4938
+  ]
+ }
+]

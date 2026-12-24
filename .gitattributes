@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.bin binary
+*.wasm binary
+dist/** linguist-generated
+model/words.txt linguist-generated

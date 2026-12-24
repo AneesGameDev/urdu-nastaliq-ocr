@@ -1,0 +1,30 @@
+{
+  "name": "urdu-nastaliq-ocr",
+  "version": "1.0.0",
+  "description": "OCR for printed Urdu (Nastaliq and Naskh) that runs in the browser and in Node. Under 2 MB, no server, no dependencies.",
+  "keywords": ["urdu", "ocr", "nastaliq", "nastaleeq", "naskh", "urdu-ocr", "webassembly", "wasm", "crnn", "ctc", "pakistan"],
+  "homepage": "https://editallpdf.com/ur/ocr-pdf/",
+  "repository": { "type": "git", "url": "git+https://github.com/AneesGameDev/urdu-nastaliq-ocr.git" },
+  "bugs": { "url": "https://github.com/AneesGameDev/urdu-nastaliq-ocr/issues" },
+  "license": "MIT",
+  "author": "PIXO LABS (SMC-Private) Limited (https://editallpdf.com)",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": { "types": "./dist/urdu-nastaliq-ocr.d.ts", "default": "./dist/urdu-nastaliq-ocr.js" },
+    "./model/*": "./model/*",
+    "./package.json": "./package.json"
+  },
+  "types": "./dist/urdu-nastaliq-ocr.d.ts",
+  "files": ["dist", "model", "src", "engine", "MODEL_CARD.md", "CREDITS.md"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node build.mjs",
+    "build:engine": "node engine/build.mjs",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "typescript": "5.9.3"
+  }
+}

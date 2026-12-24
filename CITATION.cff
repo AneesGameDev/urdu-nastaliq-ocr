@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: If you use this software in your work, please cite it.
+title: Urdu Nastaliq OCR
+abstract: OCR for printed Urdu that runs in the browser and in Node, with models under 2 MB.
+type: software
+authors:
+  - name: PIXO LABS (SMC-Private) Limited
+    website: https://editallpdf.com
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+repository-code: https://github.com/AneesGameDev/urdu-nastaliq-ocr
